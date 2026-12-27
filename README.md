@@ -18,15 +18,15 @@ The referenced paper investigates efficiency vs. accuracy trade-offs for RAG-enh
 
 This repository implements a lightweight experimental benchmark on MovieLens 100K to demonstrate training dynamics and top-N ranking evaluation.
 
-## Project Structure
-
-optiragrec_project/
-├── src/
-│   ├── optirag.py
-│   └── train_eval.py
-├── requirements.txt
-└── .gitignore
-
+## Project Structure<br/>
+<br/>
+optiragrec_project/<br/>
+├── src/<br/>
+│   ├── optirag.py<br/>
+│   └── train_eval.py<br/>
+├── requirements.txt<br/>
+└── .gitignore<br/>
+<br/>
 ## Requirements & Installation
 
 - Python 3.9+
@@ -62,24 +62,20 @@ Local execution metrics recorded on MovieLens 100K:
 
 The model converged with peak ranking performance at Epoch 2 (Hit@10: 0.1930, NDCG@10: 0.1002), and checkpoint weights were saved to `checkpoints/optirag_weights.pt`.
 
-## Citation
-
-If referencing the conceptual paper behind this experiment:
-
-@inproceedings{zhou-etal-2025-efficiency,
-  title     = {The Efficiency vs. Accuracy Trade-off: Optimizing {RAG}-Enhanced {LLM} Recommender Systems Using Multi-Head Early Exit},
-  author    = {Zhou, Huixue and Chen, Tianlong and others},
-  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics},
-  year      = {2025},
-  pages     = {26443--26458},
-  doi       = {10.18653/v1/2025.acl-long.1283},
-  url       = {https://aclanthology.org/2025.acl-long.1283/}
-}
-
-## Disclaimer
-
-This repository is an independent academic exploration and educational baseline. It is not affiliated with the paper's authors and does not claim to fully replicate the reported experimental setup or original code.
----
+## Citation<br/>
+<br/>
+If referencing the conceptual paper behind this experiment:<br/>
+<br/>
+@inproceedings{zhou-etal-2025-efficiency,<br/>
+  title     = {The Efficiency vs. Accuracy Trade-off: Optimizing {RAG}-Enhanced {LLM} Recommender Systems Using Multi-Head Early Exit},<br/>
+  author    = {Zhou, Huixue and Chen, Tianlong and others},<br/>
+  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics},<br/>
+  year      = {2025},<br/>
+  pages     = {26443--26458},<br/>
+  doi       = {10.18653/v1/2025.acl-long.1283},<br/>
+  url       = {https://aclanthology.org/2025.acl-long.1283/}<br/>
+}<br/>
+<br/>
 
 ## Author
 - Reyhaneh Osouli — Ph.D. Student in Software Engineering
